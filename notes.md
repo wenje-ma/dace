@@ -65,7 +65,7 @@ So-called simple algebra: let $\rho=\exp\{-1/\theta^2\}$, which means $R(\lvert{
 
 ### 3.2.2 Best MSPE Predictors
 
-> Let $\widehat{Y}_0=\mathrm{E}[Y_0\mid\boldsymbol{Y}_\mathrm{tr}]$ and $Y_0^*=Y_0^*(\boldsymbol{Y}_\mathrm{tr})$, then $$\mathrm{E}[(Y_0^*-\widehat{Y}_0)(\widehat{Y}_0-Y_0)]=\mathrm{E}[(Y_0^*-\widehat{Y}_0)\mathrm{E}[(\widehat{Y}_0-Y_0)\mid\boldsymbol{Y}_\mathrm{tr}]]=\mathrm{E}[(Y_0^*-\widehat{Y}_0)(\widehat{Y}_0-\mathrm{E}[Y_0\mid\boldsymbol{Y}_\mathrm{tr}])]=\mathrm{E}[(Y_0^*-\widehat{Y}_0)\times0]=0.$$
+> Let $\hat{Y}_0=\mathrm{E}[Y_0\mid\boldsymbol{Y}_\mathrm{tr}]$ and $Y_0^*=Y_0^*(\boldsymbol{Y}_\mathrm{tr})$, then $$\mathrm{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)]=\mathrm{E}[(Y_0^*-\hat{Y}_0)\mathrm{E}[(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_\mathrm{tr}]]=\mathrm{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-\mathrm{E}[Y_0\mid\boldsymbol{Y}_\mathrm{tr}])]=\mathrm{E}[(Y_0^*-\hat{Y}_0)\times0]=0.$$
 
 **Why does the second line hold?**
 
@@ -84,7 +84,7 @@ $$
 Hence, we have
 
 $$
-\mathrm{E}[(Y_0^*-\widehat{Y}_0)(\widehat{Y}_0-Y_0)]=\mathrm{E}[\mathrm{E}[(Y_0^*-\widehat{Y}_0)(\widehat{Y}_0-Y_0)\mid\boldsymbol{Y}_\mathrm{tr}]]=\mathrm{E}[(Y_0^*-\widehat{Y}_0)\mathrm{E}[(\widehat{Y}_0-Y_0)\mid\boldsymbol{Y}_\mathrm{tr}]].
+\mathrm{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)]=\mathrm{E}[\mathrm{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_\mathrm{tr}]]=\mathrm{E}[(Y_0^*-\hat{Y}_0)\mathrm{E}[(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_\mathrm{tr}]].
 $$
 
 ## 3.3 Empirical Best Linear Unbiased Prediction of Univariate Simulator Output
@@ -107,6 +107,6 @@ The essence of MLE, REML is to maximize the log-likelihood of the multivariate n
 
 **Why is it called "less biased"?**
 
-When we use the Maximum Likelihood EBLUPs, we will estimate $\boldsymbol\beta$ by losing $p$ degrees of freedom. However, the denominator of (3.3.5) is still using $n_s$, and that will produce a bias; Restricted Maximum Likelihood EBLUPs reduce $p$ degrees of freedom actively, so the denominator of $\widehat{\sigma_Z^2}$ is $n_s-p$ rather than $n_s$. Taht's why it says "less biased", and solve the conflict between "less biased" and "contains $p$ fewer 'observations'".
+When we use the Maximum Likelihood EBLUPs, we will estimate $\boldsymbol\beta$ by losing $p$ degrees of freedom. However, the denominator of (3.3.5) is still using $n_s$, and that will produce a bias; Restricted Maximum Likelihood EBLUPs reduce $p$ degrees of freedom actively, so the denominator of $\hat{\sigma_Z^2}$ is $n_s-p$ rather than $n_s$. Taht's why it says "less biased", and solve the conflict between "less biased" and "contains $p$ fewer 'observations'".
 
 ### 6.3.4 Expected Improvement Algorithms for Optimization
