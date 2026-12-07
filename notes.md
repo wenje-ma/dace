@@ -51,7 +51,7 @@ In the case above, $\alpha{}R_1(\boldsymbol0)+(1-\alpha)R_2(\boldsymbol0)=1$, wh
 
 > Calculation gives $$R(h\mid\xi)=\int_{-\infty}^{+\infty}\cos(hw)\frac1{\sqrt{2\pi}\sqrt{2\xi}}\exp\{-w^2/(4\xi)\}dw=\exp{-\xi{}h^2},h\in\mathbb{R},\tag{2.2.7}$$ which has rate parameter $\xi$.
 
-> These are $$\exp\{-(h/\theta)^2\}=\rho^{h^2}=\rho_*^{Ch^2}=\exp\{-10^\tau{}h^2\}\tag{2.2.9}$$ where $C>0$ is a given constant (often $C=4$ in examples) with (valid) values of the parameters being $\theta>0$, $p\in(0,1)$, $p_*\in(0,1)$, and $\tau\in(-\infty,+\infty)$. In words, $\theta$ is the scale parameter version of (2.2.7), $\rho$ is the correlation between two inputs for which $\lvert{}h\rvert=1$, and $\rho_*$ is the the correlation between two inputs for which $\lvert{}h\rvert=1/\sqrt{C}$ (e.g., when $C=4$ and $d=1$, $\rho_*=\mathrm{Cor}[Y(0),Y(1/2)]$). Using simple algebra, the parameter defining any of these correlations can be expressed in terms of any of the other four parameters.
+> These are $$\exp\{-(h/\theta)^2\}=\rho^{h^2}=\rho_*^{Ch^2}=\exp\{-10^\tau{}h^2\}\tag{2.2.9}$$ where $C>0$ is a given constant (often $C=4$ in examples) with (valid) values of the parameters being $\theta>0$, $p\in(0,1)$, $p_*\in(0,1)$, and $\tau\in(-\infty,+\infty)$. In words, $\theta$ is the scale parameter version of (2.2.7), $\rho$ is the correlation between two inputs for which $\lvert{}h\rvert=1$, and $\rho_*$ is the the correlation between two inputs for which $\lvert{}h\rvert=1/\sqrt{C}$ (e.g., when $C=4$ and $d=1$, $\rho_*=\operatorname{Cor}[Y(0),Y(1/2)]$). Using simple algebra, the parameter defining any of these correlations can be expressed in terms of any of the other four parameters.
 
 **What do the "rate" and "scale" mean?**
 
@@ -59,39 +59,39 @@ $\xi$ has the same dimension as $h$, and that is why it called the rate paramete
 
 While $\theta$ has not the same dimension as $h$, and that is why it call the (general) scale parameter.
 
-So-called simple algebra: let $\rho=\exp\{-1/\theta^2\}$, which means $R(\lvert{}h\rvert=1)$ (that is why the text claimed that "for which $\lvert{}h\rvert=1$"), then $\exp\{-(h/\theta)^2\}=\rho^{h^2}$. Similarly, let $\rho_*=\exp\{-1/\theta^2C\}$, which means $R(\lvert{}h\rvert=1/\sqrt{C})$, then $\exp\{-(h/\theta)^2\}=\rho^{Ch^2}$. Besides, when $C=4$ and $d=1$, $\rho_*=\exp\{-(1/2\theta)^2\}=R(\lvert{}h\rvert=1/2)=R(\lvert0-1/2\rvert)=\mathrm{Cor}[Y(0),Y(1/2)]$.
+So-called simple algebra: let $\rho=\exp\{-1/\theta^2\}$, which means $R(\lvert{}h\rvert=1)$ (that is why the text claimed that "for which $\lvert{}h\rvert=1$"), then $\exp\{-(h/\theta)^2\}=\rho^{h^2}$. Similarly, let $\rho_*=\exp\{-1/\theta^2C\}$, which means $R(\lvert{}h\rvert=1/\sqrt{C})$, then $\exp\{-(h/\theta)^2\}=\rho^{Ch^2}$. Besides, when $C=4$ and $d=1$, $\rho_*=\exp\{-(1/2\theta)^2\}=R(\lvert{}h\rvert=1/2)=R(\lvert0-1/2\rvert)=\operatorname{Cor}[Y(0),Y(1/2)]$.
 
 ## 3.2 BLUP and Minimum MSPE Predictors
 
 ### 3.2.2 Best MSPE Predictors
 
-> Let $\hat{Y}_0=\mathrm{E}[Y_0\mid\boldsymbol{Y}_\mathrm{tr}]$ and $Y_0^*=Y_0^*(\boldsymbol{Y}_\mathrm{tr})$, then $$\mathrm{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)]=\mathrm{E}[(Y_0^*-\hat{Y}_0)\mathrm{E}[(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_\mathrm{tr}]]=\mathrm{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-\mathrm{E}[Y_0\mid\boldsymbol{Y}_\mathrm{tr}])]=\mathrm{E}[(Y_0^*-\hat{Y}_0)\times0]=0.$$
+> Let $\hat{Y}_0=\operatorname{E}[Y_0\mid\boldsymbol{Y}_\operatorname{tr}]$ and $Y_0^*=Y_0^*(\boldsymbol{Y}_\operatorname{tr})$, then $$\operatorname{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)]=\operatorname{E}[(Y_0^*-\hat{Y}_0)\operatorname{E}[(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_\operatorname{tr}]]=\operatorname{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-\operatorname{E}[Y_0\mid\boldsymbol{Y}_\operatorname{tr}])]=\operatorname{E}[(Y_0^*-\hat{Y}_0)\times0]=0.$$
 
 **Why does the second line hold?**
 
 The law of total expectation:
 
 $$
-\mathrm{E}[X]=\mathrm{E}[\mathrm{E}[X\mid\boldsymbol{Y}_\mathrm{tr}]];
+\operatorname{E}[X]=\operatorname{E}[\operatorname{E}[X\mid\boldsymbol{Y}_\operatorname{tr}]];
 $$
 
 The properity of conditional expection: If random variable $Z$ is measured with respect to $\mathcal{G}$, then
 
 $$
-\mathrm{E}[ZW\mid\mathcal{G}]=Z\mathrm{E}[W\mid\mathcal{G}].
+\operatorname{E}[ZW\mid\mathcal{G}]=Z\operatorname{E}[W\mid\mathcal{G}].
 $$
 
 Hence, we have
 
 $$
-\mathrm{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)]=\mathrm{E}[\mathrm{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_\mathrm{tr}]]=\mathrm{E}[(Y_0^*-\hat{Y}_0)\mathrm{E}[(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_\mathrm{tr}]].
+\operatorname{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)]=\operatorname{E}[\operatorname{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_\operatorname{tr}]]=\operatorname{E}[(Y_0^*-\hat{Y}_0)\operatorname{E}[(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_\operatorname{tr}]].
 $$
 
 ## 3.3 Empirical Best Linear Unbiased Prediction of Univariate Simulator Output
 
 ### 3.3.1 Introduction
 
-> All except the "cross-validation" estimator of $\boldsymbol\kappa$ require that the training data satisfy $$[\boldsymbol{Y}^\mathrm{tr}|\boldsymbol\beta,\sigma_Z^2,\boldsymbol\kappa]\sim\mathcal{N}_{n_s}(\boldsymbol{F}_\mathrm{tr}\boldsymbol\beta,\sigma_Z^2\boldsymbol{R}_\mathrm{tr}).$$
+> All except the "cross-validation" estimator of $\boldsymbol\kappa$ require that the training data satisfy $$[\boldsymbol{Y}^\operatorname{tr}|\boldsymbol\beta,\sigma_Z^2,\boldsymbol\kappa]\sim\mathcal{N}_{n_s}(\boldsymbol{F}_\operatorname{tr}\boldsymbol\beta,\sigma_Z^2\boldsymbol{R}_\operatorname{tr}).$$
 
 **Why should we except the "cross-validation"?**
 
@@ -103,7 +103,7 @@ The essence of MLE, REML is to maximize the log-likelihood of the multivariate n
 > 
 > ...
 > 
-> Assuming that $\boldsymbol{F}^\mathrm{tr}$ is of full column rank $p$, this method first chooses an $(n_s−p)\times{}n_s$ matrix $\boldsymbol{C}$ of full row rank, $n_s−p$, that satisfies $C\boldsymbol{F}^\mathrm{tr}=0$. The REML estimator of $\boldsymbol\kappa$ is the maximizer of the likelihood of the linearly transformed "data": $$\boldsymbol{W}\equiv\boldsymbol{C}\boldsymbol{Y}^\mathrm{tr}\sim\mathcal{N}(\boldsymbol{C}\boldsymbol{F}_\mathrm{tr}\boldsymbol\beta=\boldsymbol0,\sigma_Z^2\boldsymbol{C}\boldsymbol{R}_\mathrm{tr}(\boldsymbol\kappa)\boldsymbol{C}^{\top}).$$ Notice $\boldsymbol{W}$ has the disadvantage that it contains $p$ fewer "observations" than $\boldsymbol{Y}^\mathrm{tr}$, but it has the advantage that the distribution of $\boldsymbol{W}$ does not depend on the unknown $\boldsymbol\beta$.
+> Assuming that $\boldsymbol{F}^\operatorname{tr}$ is of full column rank $p$, this method first chooses an $(n_s−p)\times{}n_s$ matrix $\boldsymbol{C}$ of full row rank, $n_s−p$, that satisfies $C\boldsymbol{F}^\operatorname{tr}=0$. The REML estimator of $\boldsymbol\kappa$ is the maximizer of the likelihood of the linearly transformed "data": $$\boldsymbol{W}\equiv\boldsymbol{C}\boldsymbol{Y}^\operatorname{tr}\sim\mathcal{N}(\boldsymbol{C}\boldsymbol{F}_\operatorname{tr}\boldsymbol\beta=\boldsymbol0,\sigma_Z^2\boldsymbol{C}\boldsymbol{R}_\operatorname{tr}(\boldsymbol\kappa)\boldsymbol{C}^{\top}).$$ Notice $\boldsymbol{W}$ has the disadvantage that it contains $p$ fewer "observations" than $\boldsymbol{Y}^\operatorname{tr}$, but it has the advantage that the distribution of $\boldsymbol{W}$ does not depend on the unknown $\boldsymbol\beta$.
 
 **Why is it called "less biased"?**
 
