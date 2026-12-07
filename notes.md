@@ -65,14 +65,14 @@ So-called simple algebra: let $\rho=\exp\{-1/\theta^2\}$, which means $R(\lvert{
 
 ### 3.2.2 Best MSPE Predictors
 
-> Let $\hat{Y}_0=\operatorname{E}[Y_0\mid\boldsymbol{Y}_\operatorname{tr}]$ and $Y_0^*=Y_0^*(\boldsymbol{Y}_\operatorname{tr})$, then $$\operatorname{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)]=\operatorname{E}[(Y_0^*-\hat{Y}_0)\operatorname{E}[(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_\operatorname{tr}]]=\operatorname{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-\operatorname{E}[Y_0\mid\boldsymbol{Y}_\operatorname{tr}])]=\operatorname{E}[(Y_0^*-\hat{Y}_0)\times0]=0.$$
+> Let $\hat{Y}_0=\operatorname{E}[Y_0\mid\boldsymbol{Y}_{\operatorname{tr}}]$ and $Y_0^*=Y_0^*(\boldsymbol{Y}_{\operatorname{tr}})$, then $$\operatorname{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)]=\operatorname{E}[(Y_0^*-\hat{Y}_0)\operatorname{E}[(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_{\operatorname{tr}}]]=\operatorname{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-\operatorname{E}[Y_0\mid\boldsymbol{Y}_{\operatorname{tr}}])]=\operatorname{E}[(Y_0^*-\hat{Y}_0)\times0]=0.$$
 
 **Why does the second line hold?**
 
 The law of total expectation:
 
 $$
-\operatorname{E}[X]=\operatorname{E}[\operatorname{E}[X\mid\boldsymbol{Y}_\operatorname{tr}]];
+\operatorname{E}[X]=\operatorname{E}[\operatorname{E}[X\mid\boldsymbol{Y}_{\operatorname{tr}}]];
 $$
 
 The properity of conditional expection: If random variable $Z$ is measured with respect to $\mathcal{G}$, then
@@ -84,14 +84,14 @@ $$
 Hence, we have
 
 $$
-\operatorname{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)]=\operatorname{E}[\operatorname{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_\operatorname{tr}]]=\operatorname{E}[(Y_0^*-\hat{Y}_0)\operatorname{E}[(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_\operatorname{tr}]].
+\operatorname{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)]=\operatorname{E}[\operatorname{E}[(Y_0^*-\hat{Y}_0)(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_{\operatorname{tr}}]]=\operatorname{E}[(Y_0^*-\hat{Y}_0)\operatorname{E}[(\hat{Y}_0-Y_0)\mid\boldsymbol{Y}_{\operatorname{tr}}]].
 $$
 
 ## 3.3 Empirical Best Linear Unbiased Prediction of Univariate Simulator Output
 
 ### 3.3.1 Introduction
 
-> All except the "cross-validation" estimator of $\boldsymbol\kappa$ require that the training data satisfy $$[\boldsymbol{Y}^\operatorname{tr}|\boldsymbol\beta,\sigma_Z^2,\boldsymbol\kappa]\sim\mathcal{N}_{n_s}(\boldsymbol{F}_\operatorname{tr}\boldsymbol\beta,\sigma_Z^2\boldsymbol{R}_\operatorname{tr}).$$
+> All except the "cross-validation" estimator of $\boldsymbol\kappa$ require that the training data satisfy $$[\boldsymbol{Y}^{\operatorname{tr}}|\boldsymbol\beta,\sigma_Z^2,\boldsymbol\kappa]\sim\mathcal{N}_{n_s}(\boldsymbol{F}_{\operatorname{tr}}\boldsymbol\beta,\sigma_Z^2\boldsymbol{R}_{\operatorname{tr}}).$$
 
 **Why should we except the "cross-validation"?**
 
@@ -103,7 +103,7 @@ The essence of MLE, REML is to maximize the log-likelihood of the multivariate n
 > 
 > ...
 > 
-> Assuming that $\boldsymbol{F}^\operatorname{tr}$ is of full column rank $p$, this method first chooses an $(n_s−p)\times{}n_s$ matrix $\boldsymbol{C}$ of full row rank, $n_s−p$, that satisfies $C\boldsymbol{F}^\operatorname{tr}=0$. The REML estimator of $\boldsymbol\kappa$ is the maximizer of the likelihood of the linearly transformed "data": $$\boldsymbol{W}\equiv\boldsymbol{C}\boldsymbol{Y}^\operatorname{tr}\sim\mathcal{N}(\boldsymbol{C}\boldsymbol{F}_\operatorname{tr}\boldsymbol\beta=\boldsymbol0,\sigma_Z^2\boldsymbol{C}\boldsymbol{R}_\operatorname{tr}(\boldsymbol\kappa)\boldsymbol{C}^{\top}).$$ Notice $\boldsymbol{W}$ has the disadvantage that it contains $p$ fewer "observations" than $\boldsymbol{Y}^\operatorname{tr}$, but it has the advantage that the distribution of $\boldsymbol{W}$ does not depend on the unknown $\boldsymbol\beta$.
+> Assuming that $\boldsymbol{F}^{\operatorname{tr}}$ is of full column rank $p$, this method first chooses an $(n_s−p)\times{}n_s$ matrix $\boldsymbol{C}$ of full row rank, $n_s−p$, that satisfies $C\boldsymbol{F}^{\operatorname{tr}}=0$. The REML estimator of $\boldsymbol\kappa$ is the maximizer of the likelihood of the linearly transformed "data": $$\boldsymbol{W}\equiv\boldsymbol{C}\boldsymbol{Y}^{\operatorname{tr}}\sim\mathcal{N}(\boldsymbol{C}\boldsymbol{F}_{\operatorname{tr}}\boldsymbol\beta=\boldsymbol0,\sigma_Z^2\boldsymbol{C}\boldsymbol{R}_{\operatorname{tr}}(\boldsymbol\kappa)\boldsymbol{C}^{\top}).$$ Notice $\boldsymbol{W}$ has the disadvantage that it contains $p$ fewer "observations" than $\boldsymbol{Y}^{\operatorname{tr}}$, but it has the advantage that the distribution of $\boldsymbol{W}$ does not depend on the unknown $\boldsymbol\beta$.
 
 **Why is it called "less biased"?**
 
