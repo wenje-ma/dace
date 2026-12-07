@@ -27,7 +27,7 @@ Hence, if we have known the distuibution of $\boldsymbol{Y}_1$, we can easily co
 
 ### 2.2.2 Some Correlation Functions for GP Models
 
-> *Example 2.2*. Arguably the simplest application of (2.2.6) is when $d=1$ and $f(w)$ is the uniform density over a symmetric interval which is taken to be $(-1/\xi,+1/\xi)$ for a given $\xi>0$. Thus the spectral density is $$f(w)=\begin{cases}\xi/2,&-1/\xi<{}w<1/\xi,\\0,&\text{otherwise}.\end{cases}$$ The corresponding correlation function is $$R(h\mid\xi)=\int_{-1/\xi}^{+1\xi}\frac\xi2\cos(hw)\mathrm{d}w=\begin{cases}\frac{\sin(h/\xi)}{h/\xi},&h\ne0,\\1,&h=0,\end{cases}$$ which has scale parameter $\xi$. Figure 2.5, which plots $R(h\mid\xi=1/4\pi)$ over $[-1,+1]$, shows that this correlation can be used to describe processes that have both positive and negative correlations.
+> *Example 2.2*. Arguably the simplest application of (2.2.6) is when $d=1$ and $f(w)$ is the uniform density over a symmetric interval which is taken to be $(-1/\xi,+1/\xi)$ for a given $\xi>0$. Thus the spectral density is $$f(w)=\begin{cases}\xi/2,&-1/\xi<{}w<1/\xi,\\0,&\text{otherwise}.\end{cases}$$ The corresponding correlation function is $$R(h\mid\xi)=\int_{-1/\xi}^{+1\xi}\frac\xi2\cos(hw)dw=\begin{cases}\frac{\sin(h/\xi)}{h/\xi},&h\ne0,\\1,&h=0,\end{cases}$$ which has scale parameter $\xi$. Figure 2.5, which plots $R(h\mid\xi=1/4\pi)$ over $[-1,+1]$, shows that this correlation can be used to describe processes that have both positive and negative correlations.
 
 **Why does the author emphasize "both positive and negative correlations"?**
 
@@ -49,7 +49,7 @@ $$
 
 In the case above, $\alpha{}R_1(\boldsymbol0)+(1-\alpha)R_2(\boldsymbol0)=1$, which is still a valid correlation function.
 
-> Calculation gives $$R(h\mid\xi)=\int_{-\infty}^{+\infty}\cos(hw)\frac1{\sqrt{2\pi}\sqrt{2\xi}}\exp\{-w^2/(4\xi)\}\mathrm{d}w=\exp{-\xi{}h^2},h\in\mathbb{R},\tag{2.2.7}$$ which has rate parameter $\xi$.
+> Calculation gives $$R(h\mid\xi)=\int_{-\infty}^{+\infty}\cos(hw)\frac1{\sqrt{2\pi}\sqrt{2\xi}}\exp\{-w^2/(4\xi)\}dw=\exp{-\xi{}h^2},h\in\mathbb{R},\tag{2.2.7}$$ which has rate parameter $\xi$.
 
 > These are $$\exp\{-(h/\theta)^2\}=\rho^{h^2}=\rho_*^{Ch^2}=\exp\{-10^\tau{}h^2\}\tag{2.2.9}$$ where $C>0$ is a given constant (often $C=4$ in examples) with (valid) values of the parameters being $\theta>0$, $p\in(0,1)$, $p_*\in(0,1)$, and $\tau\in(-\infty,+\infty)$. In words, $\theta$ is the scale parameter version of (2.2.7), $\rho$ is the correlation between two inputs for which $\lvert{}h\rvert=1$, and $\rho_*$ is the the correlation between two inputs for which $\lvert{}h\rvert=1/\sqrt{C}$ (e.g., when $C=4$ and $d=1$, $\rho_*=\mathrm{Cor}[Y(0),Y(1/2)]$). Using simple algebra, the parameter defining any of these correlations can be expressed in terms of any of the other four parameters.
 
