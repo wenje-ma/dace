@@ -34,7 +34,7 @@ Hence, if we have known the distuibution of $\boldsymbol{Y}_1$, we can easily co
 The reason is that many popular correlation functions usually only have positive correlations. Such as
 
 $$
-R(h)=\exp(-\frac{\lvert{}h\rvert^2}{\xi^2})\text{~and~}R(h)=\exp(-\frac{\lvert{}h\rvert}{\xi}).
+R(h)=\exp(-\frac{|h|^2}{\xi^2})\text{~and~}R(h)=\exp(-\frac{|h|}{\xi}).
 $$
 
 Besides, $R(h\mid\xi)$ which have both positive and negative correlations means the plot of $R(h\mid\xi)$ acrossing $y=0$.
@@ -51,7 +51,7 @@ In the case above, $\alpha{}R_1(\boldsymbol0)+(1-\alpha)R_2(\boldsymbol0)=1$, wh
 
 > Calculation gives $$R(h\mid\xi)=\int_{-\infty}^{+\infty}\cos(hw)\frac1{\sqrt{2\pi}\sqrt{2\xi}}\exp\{-w^2/(4\xi)\}dw=\exp{-\xi{}h^2},h\in\mathbb{R},\tag{2.2.7}$$ which has rate parameter $\xi$.
 
-> These are $$\exp\{-(h/\theta)^2\}=\rho^{h^2}=\rho_*^{Ch^2}=\exp\{-10^\tau{}h^2\}\tag{2.2.9}$$ where $C>0$ is a given constant (often $C=4$ in examples) with (valid) values of the parameters being $\theta>0$, $p\in(0,1)$, $p_*\in(0,1)$, and $\tau\in(-\infty,+\infty)$. In words, $\theta$ is the scale parameter version of (2.2.7), $\rho$ is the correlation between two inputs for which $\lvert{}h\rvert=1$, and $\rho_*$ is the the correlation between two inputs for which $\lvert{}h\rvert=1/\sqrt{C}$ (e.g., when $C=4$ and $d=1$, $\rho_*=\operatorname{Cor}[Y(0),Y(1/2)]$). Using simple algebra, the parameter defining any of these correlations can be expressed in terms of any of the other four parameters.
+> These are $$\exp\{-(h/\theta)^2\}=\rho^{h^2}=\rho_*^{Ch^2}=\exp\{-10^\tau{}h^2\}\tag{2.2.9}$$ where $C>0$ is a given constant (often $C=4$ in examples) with (valid) values of the parameters being $\theta>0$, $p\in(0,1)$, $p_*\in(0,1)$, and $\tau\in(-\infty,+\infty)$. In words, $\theta$ is the scale parameter version of (2.2.7), $\rho$ is the correlation between two inputs for which $|h|=1$, and $\rho_*$ is the the correlation between two inputs for which $|h|=1/\sqrt{C}$ (e.g., when $C=4$ and $d=1$, $\rho_*=\operatorname{Cor}[Y(0),Y(1/2)]$). Using simple algebra, the parameter defining any of these correlations can be expressed in terms of any of the other four parameters.
 
 **What do the "rate" and "scale" mean?**
 
@@ -59,7 +59,7 @@ $\xi$ has the same dimension as $h$, and that is why it called the rate paramete
 
 While $\theta$ has not the same dimension as $h$, and that is why it call the (general) scale parameter.
 
-So-called simple algebra: let $\rho=\exp\{-1/\theta^2\}$, which means $R(\lvert{}h\rvert=1)$ (that is why the text claimed that "for which $\lvert{}h\rvert=1$"), then $\exp\{-(h/\theta)^2\}=\rho^{h^2}$. Similarly, let $\rho_*=\exp\{-1/\theta^2C\}$, which means $R(\lvert{}h\rvert=1/\sqrt{C})$, then $\exp\{-(h/\theta)^2\}=\rho^{Ch^2}$. Besides, when $C=4$ and $d=1$, $\rho_*=\exp\{-(1/2\theta)^2\}=R(\lvert{}h\rvert=1/2)=R(\lvert0-1/2\rvert)=\operatorname{Cor}[Y(0),Y(1/2)]$.
+So-called simple algebra: let $\rho=\exp\{-1/\theta^2\}$, which means $R(|h|=1)$ (that is why the text claimed that "for which $|h|=1$"), then $\exp\{-(h/\theta)^2\}=\rho^{h^2}$. Similarly, let $\rho_*=\exp\{-1/\theta^2C\}$, which means $R(|h|=1/\sqrt{C})$, then $\exp\{-(h/\theta)^2\}=\rho^{Ch^2}$. Besides, when $C=4$ and $d=1$, $\rho_*=\exp\{-(1/2\theta)^2\}=R(|h|=1/2)=R(|0-1/2|)=\operatorname{Cor}[Y(0),Y(1/2)]$.
 
 ## 3.2 BLUP and Minimum MSPE Predictors
 
